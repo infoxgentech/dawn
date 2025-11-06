@@ -1422,7 +1422,7 @@
           },
           {
             "value": "page",
-            "label": "t:settings_schema.cart.settings.cart_type.page.label"
+            "label": "Pages"
           },
           {
             "value": "notification",
